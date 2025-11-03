@@ -1,0 +1,115 @@
+/* Main container */
+.to-do-list {
+    background-color: #5179ae;
+    width: 400px;
+    min-height: 500px;
+    margin: 80px auto;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.to-do-list h1 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Input area */
+.to-do-list input {
+    width: 230px;
+    padding: 10px;
+    border: 1px solid #711111;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.to-do-list input:focus {
+    border-color: #3b82f6;
+}
+
+/* Add button */
+.add-buttonn {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-left: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-buttonn:hover {
+    background-color: #2563eb;
+}
+
+/* Task list */
+.to-do-list ol {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    width: 100%;
+}
+
+/* Task items */
+.to-do-list li {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s;
+}
+
+.to-do-list li:hover {
+    background-color: #f1f5f9;
+}
+
+/* Task text */
+.text {
+    flex-grow: 1;
+    font-size: 15px;
+    color: #222;
+}
+
+/* Buttons */
+.delete-butoon,
+.move-butoon {
+    border: none;
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+/* Delete button */
+.delete-butoon {
+    background-color: #ef4444;
+    color: white;
+}
+
+.delete-butoon:hover {
+    background-color: #dc2626;
+}
+
+/* Move buttons */
+.move-butoon {
+    background-color: #10b981;
+    color: white;
+}
+
+.move-butoon:hover {
+    background-color: #059669;
+}
